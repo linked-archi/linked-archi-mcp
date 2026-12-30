@@ -123,7 +123,7 @@ Resolution stops at the first match and never falls back:
 
 3 and 4 are the same tree: the
 [linked-archi-apm](https://github.com/linked-archi/linked-archi-apm) skills at the
-submodule's released tag (currently `v0.10.0`), copied into the wheel unmodified at build
+submodule's released tag (currently `v0.13.0`), copied into the wheel unmodified at build
 time. To serve the skills you installed with APM instead, point the server at them:
 
 ```bash

@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.1.0 - unreleased
+## 0.1.0 - 2026-12-30
 
-First version. Bundles the linked-archi-apm skills at v0.10.0.
+First version. Bundles the linked-archi-apm skills at v0.13.0.
 
 ### Tools, resources and prompt
 
