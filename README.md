@@ -4,7 +4,7 @@
 
 An [MCP](https://modelcontextprotocol.io) server for read-only analysis of architecture
 knowledge graphs: ArchiMate, BPMN, C4/Structurizr, Backstage and LeanIX models converted to RDF
-by the [Linked.Archi converters](https://gitlab.com/linked-archi/linked-archi-tools/converters/converters).
+by the [Linked.Archi converters](https://github.com/linked-archi/converters).
 
 It is a thin adapter over the
 [linked-archi-apm](https://github.com/linked-archi/linked-archi-apm) agent skills. The skills
